@@ -1,0 +1,135 @@
+{
+    "header": {
+        "title": "Summer Sale for all swimsuits and free express delivery - 50% OFF! Shop Now"
+    },
+    "top_bar_sale_text": "Summer Sale For All Swim Suits - OFF 50%!",
+    "shopNow": "Shop Now",
+    "nav": {
+        "home": "Home",
+        "about": "About Us",
+        "contact": "Contact",
+        "signUp": "Sign Up",
+        "input": "What are you looking for? "
+    },
+    "signin": {
+        "create": "Create an account",
+        "subtitle": "Enter your details below",
+        "name": "Name",
+        "email": "Email or Phone Number",
+        "password": "Password",
+        "button": "Create Account",
+        "button2": "Sign up with Google",
+        "haveAccount": "Already have an account?",
+        "login": "Log in"
+    },
+        "Section1": {
+        "women": "Woman’s Fashion",
+        "men" : "Men’s Fashion",
+        "electronics" : "Electronics",
+        "home": "Home & Lifestyle",
+        "medicine": "Medicine",
+        "sports": "Sports & Outdoor",
+        "baby": "Baby & Toys",
+        "groceries": "Groceries & Pets",
+        "health": "Health & Beauty"
+    },
+  "section2": {
+        "label": "Today's",
+        "title": "Flash Sales",
+        "viewAll": "View All Products",
+        "addToCart": "Add To Cart",
+        "timer": {
+            "Days": "Days",
+            "Hours": "Hours",
+            "Minutes": "Minutes",
+            "Seconds": "Seconds"
+        }
+    },
+    "products": {
+        "gamepad": "HAVIT HV-G92 Gamepad",
+        "keyboard": "AK-900 Wired Keyboard",
+        "monitor": "IPS LCD Gaming Monitor",
+        "chair": "S-Series Comfort Chair"
+    },
+    "notFound": {
+        "title": "404 - Page Not Found",
+        "message": "Sorry, the page you are looking for does not exist.",
+        "homeButton": "Back to home page"
+    },
+    "contact": {
+        "call1": "Contact Us",
+        "call2": "We are available 24/7, 7 days a week.",
+        "call3": "Phone: +8801611112222",
+        "write1": "Write to Us",
+        "write2": "Fill out our form and we will contact you within 24 hours.",
+        "write3":"Emails: customer@exclusive.com",
+        "write4": "Emails: support@exclusive.com"
+    },
+    "tg": {
+        "name": "Your Name *",
+        "email": "Your Email *",
+        "phone": "Your Phone *",
+        "message": "Your Message *",
+        "button": "Send Message"
+    },
+    "about": {
+        "title": "Our Story",
+        "description1": "Launched in 2015, Exclusive is South Asia’s premier online shopping marketplace with an active presence in Bangladesh. Supported by a wide range of tailored marketing, data and service solutions, Exclusive has 10,500 sellers and 300 brands and serves 3 millions customers across the region.",
+        "description2": "Exclusive has more than 1 Million products to offer, growing at a very fast. Exclusive offers a diverse assortment in categories ranging from consumer electronics to fashion."
+    },
+    "aboutcard": {
+        "title1": "10.5k ",
+        "description1": "Sallers active our site",
+        "title2": "33k",
+        "description2": "Mopnthly Produduct Sale",
+        "title3": "45.5k",
+        "description3": "Customer active in our site",
+        "title4": "25k",
+        "description4": "Anual gross sale in our site"
+    },
+    "section13":{
+        "title1": "FREE AND FAST DELIVERY",
+        "description1": "Free delivery for all orders over $140",
+        "title2": "24/7 CUSTOMER SERVICE",
+        "description2": "Friendly 24/7 customer support",
+        "title3": "MONEY BACK GUARANTEE",
+        "description3": "We reurn money within 30 days"
+    },
+  "account": {
+    "title": "Edit Your Profile",
+    "welcome": "Welcome!",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "address": "Address",
+    "passChanges": "Password Changes",
+    "currentPass": "Current Password",
+    "newPass": "New Password",
+    "confPass": "Confirm New Password",
+    "cancel": "Cancel",
+    "save": "Save Changes",
+    "manage": "Manage My Account",
+    "myProfile": "My Profile",
+    "orders": "My Orders"
+  },
+  "Category":{
+    "category":"Categories",
+    "browse":"Browse By Category"
+  },
+  "Section4": {
+    "thisMonth": "This Month",
+    "bestSelling": "Best Selling Products",
+    "viewAll": "View All",
+    "addToCart": "Add To Cart"
+  },
+  "Section5": {
+    "categories": "Categories",
+    "title": "Enhance Your Music Experience",
+    "buyNow": "Buy Now!",
+    "hours": "Hours",
+    "days": "Days",
+    "minutes": "Minutes",
+    "seconds": "Seconds"
+  }
+}
+

@@ -1,0 +1,31 @@
+.notfound-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.notfound-title {
+    font-size: 90px;
+}
+
+.notfound-message {
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+.back {
+    margin-top: 20px;
+    padding: 15px 40px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #DB4444;
+    color: #fff;
+    cursor: pointer;
+}
+
+.back:hover {
+    background-color: red;
+}

@@ -1,0 +1,106 @@
+.contact-page {
+  padding: 80px 5%;
+  font-family: sans-serif;
+}
+
+.contact-konteyner {
+  display: flex;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.info-blok {
+  flex: 1;
+  padding: 40px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  border-radius: 4px;
+}
+
+.qizil-aylana {
+  background: #db4444;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-qator h3 {
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+.info-qator p {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+hr {
+  margin: 30px 0;
+  border: none;
+  border-top: 1px solid #ccc;
+}
+
+.contact-forma {
+  flex: 2;
+  padding: 40px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+  border-radius: 4px;
+}
+
+.inputlar-qatori {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.inputlar-qatori input, textarea {
+  background: #f5f5f5;
+  border: none;
+  padding: 13px;
+  border-radius: 4px;
+  outline: none;
+  width: 100%;
+}
+
+.tugma-joyi {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.tugma-joyi button {
+  background: #db4444;
+  color: white;
+  border: none;
+  padding: 16px 48px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  .contact-konteyner {
+    flex-direction: column;
+  }
+  
+  .inputlar-qatori {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-page {
+    padding: 30px 15px;
+  }
+  
+  .contact-forma, .info-blok {
+    padding: 20px;
+  }
+
+  .tugma-joyi button {
+    width: 100%;
+  }
+}

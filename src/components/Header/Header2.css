@@ -1,0 +1,81 @@
+.header1-top-bar {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 12px 0; /* Tugmalar uchun biroz kichraytirildi */
+    font-family: 'Poppins', sans-serif;
+    width: 100%;
+    position: relative;
+    z-index: 5000 !important;
+}
+
+.header1-container {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header1-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.header1-sale-text {
+    margin: 0;
+    font-size: 14px;
+}
+
+.header1-shop-now {
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: underline;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+/* SALOM klassi uchun maxsus stillar */
+.salom {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 20px;
+}
+
+.salom button {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+    transition: 0.3s;
+    padding: 0;
+}
+
+.salom button:hover {
+    color: #DB4444; /* Aktivlashganda qizil rang */
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+    .header1-container {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .header1-sale-text {
+        display: none;
+    }
+    .salom {
+        margin-left: 0;
+        justify-content: center;
+        width: 100%;
+    }
+}

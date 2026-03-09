@@ -1,0 +1,272 @@
+.playstation{
+    background-color: black;
+    width: 630px;
+    height: 600px;
+    background-image: url("../../assets/play.webp");
+    background-repeat: no-repeat;
+    background-position-y:90px ;
+}
+.playtext h1{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 24px;
+    letter-spacing: 3%;
+    color: #FAFAFA;
+    margin-bottom: 10px;
+}
+.playtext p{
+    font-weight: 300;
+    font-size: 14px;
+    letter-spacing: 0%;
+    color: #d1cdcd;
+    margin-bottom: 10px;
+}
+.playtext a{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #FAFAFA;
+    
+}
+.playtext{
+    padding-top: 440px;
+    padding-left: 20px;
+}
+.womentext h1{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 24px;
+    letter-spacing: 3%;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+.womentext p{
+    font-weight: 300;
+    font-size: 14px;
+    letter-spacing: 0%;
+    color: #b9b5b5;
+    margin-bottom: 10px;
+}
+.womentext a{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #FAFAFA;
+}
+.women{
+    width: 630px;
+    height: 284px;
+    background-color: black;
+    background-image: url("../../assets/women.webp");
+    background-position-x:150px ;
+    background-repeat: no-repeat;
+    margin-bottom: 32px;
+}
+.womentext{
+    padding-left: 14px;
+    padding-top: 148px;
+}
+.container7{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 100px;
+}
+.sec7wr{
+    display: flex;
+    gap: 30px;
+}
+.speakertext h1{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 24px;
+    letter-spacing: 3%;
+    color: #FAFAFA;
+    margin-bottom: 10px;
+}
+.speakertext p{
+    font-weight: 300;
+    font-size: 14px;
+    letter-spacing: 0%;
+    color: #c1bcbc;
+    margin-bottom: 10px;
+}
+.speakertext a{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #FAFAFA;
+}
+.speaker{
+    width: 315px;
+    height: 284px;
+    background-color: black;
+    background-image: url("../../assets/speaker.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.speakertext{
+    padding-top: 175px;
+    padding-left: 15px;
+}
+.parfume{
+    width: 315px;
+    height: 284px;
+    background-color: black;
+    background-image: url("../../assets/parfume.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.parfumetext h1{
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 24px;
+    letter-spacing: 3%;
+    color: #FAFAFA;
+    margin-bottom: 8px;
+}
+.parfumetext p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #FAFAFA;
+    margin-bottom: 8px;
+}
+.parfumetext a{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #FAFAFA;
+}
+.parfumetext{
+    padding-top: 175px;
+    padding-left: 15px;
+}
+
+.sec7 {
+    padding: 20px 0;
+}
+
+.container7 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 100px;
+}
+
+.sec7-wr {
+    display: flex;
+    flex-direction: column;
+}
+
+.sec7wr {
+    display: flex;
+    gap: 30px;
+}
+
+@media (max-width: 1200px) {
+    .container7 {
+        gap: 20px;
+        padding: 0 20px;
+    }
+    .playstation, .women {
+        width: 500px;
+    }
+    .speaker, .parfume {
+        width: 240px;
+    }
+}
+
+@media (max-width: 998px) {
+    .container7 {
+        flex-direction: column;
+        align-items: center;
+    }
+    .playstation, .sec7-wr {
+        width: 100%;
+        max-width: 630px;
+    }
+    .section6-header {
+        margin-left: 0 !important;
+        text-align: center;
+        padding: 0 20px;
+    }
+    .tag {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .women {
+        width: 100%;
+        background-position: center right;
+    }
+    .sec7wr {
+        gap: 15px;
+    }
+    .speaker, .parfume {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .playstation {
+        height: 450px;
+        background-position: center top;
+        background-size: 80%;
+    }
+    .playtext {
+        padding-top: 300px;
+        text-align: center;
+        padding-left: 0;
+    }
+    .women {
+        height: 400px;
+        background-position: center top;
+        background-size: contain;
+    }
+    .womentext {
+        padding-top: 250px;
+        text-align: center;
+        padding-left: 0;
+    }
+    .sec7wr {
+        flex-direction: column;
+    }
+    .speaker, .parfume {
+        height: 300px;
+        background-size: 60%;
+    }
+    .speakertext, .parfumetext {
+        padding-top: 180px;
+        text-align: center;
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 380px) {
+    .playtext h1, .womentext h1, .speakertext h1, .parfumetext h1 {
+        font-size: 20px;
+    }
+    .playtext p, .womentext p {
+        font-size: 12px;
+    }
+    .playtext br, .womentext br {
+        display: none;
+    }
+    .playstation, .women, .speaker, .parfume {
+        background-position: center 10px;
+    }
+}
+
+@media (max-width: 330px) {
+    .section6-header h2 {
+        font-size: 22px;
+    }
+    .playtext, .womentext, .speakertext, .parfumetext {
+        padding-bottom: 20px;
+    }
+}

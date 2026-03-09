@@ -1,0 +1,135 @@
+{
+    "header": {
+        "title": "Yozgi savdo barcha suzish kostyumlari va bepul ekspress etkazib berish uchun - 50% OFF! Hozir xarid qilish"
+    },
+        "nav": {
+            "home": "Bosh sahifa",
+            "about": "Biz haqimizda",
+            "contact": "Aloqa",
+            "signUp": "Ro'yxatdan o'tish",
+            "input": "Nimani qidiryapsiz? "
+    },
+    "signin": {
+        "create": "Account yaratish",
+        "subtitle": "Quyidagi ma'lumotlarni kiriting",
+        "name": "Ism",
+        "email": "Email yoki telefon",
+        "password": "Parol",
+        "button": "Account yaratish",
+        "button2": "Google bilan ro'yxatdan o'tish",
+        "haveAccount": "Allaqachon hisobingiz bormi?",
+        "login": "Kirish"
+    },
+    "Section1": {
+        "women": "Ayollar modasi",
+        "men" : "Erkaklar modasi",
+        "electronics" : "Elektronika",
+        "home": "Uy va hayot tarzi",
+        "medicine": "Tibbiyot",
+        "sports": "Sport va ochiq havoda",
+        "baby": "Bola va o'yinchoqlar",
+        "groceries": "Oziq-ovqat va uy hayvonlari",
+        "health": "Sog'liq va go'zallik"
+     },
+        "section2": {
+        "label": "Bugungi",
+        "title": "Tezkor chegirmalar",
+        "viewAll": "Barcha mahsulotlar",
+        "addToCart": "Savatga qo'shish",
+        "timer": {
+            "Days": "Kun",
+            "Hours": "Soat",
+            "Minutes": "Daqiqa",
+            "Seconds": "Soniya"
+        }
+    },
+    "products": {
+        "gamepad": "HAVIT HV-G92 Gamepad",
+        "keyboard": "AK-900 Simli klaviatura",
+        "monitor": "IPS LCD o'yin monitori",
+        "chair": "S-Series qulay kreslo"
+    },
+    "notFound": {
+        "title": "404 - Sahifa topilmadi",
+        "message": "Kechirasiz, siz qidirayotgan sahifa mavjud emas.",
+        "homeButton": "Bosh sahifaga qaytish"
+    },
+    "contact": {
+        "call1": "Biz bilan bog'laning",
+        "call2": "Biz 24/7, haftaning 7 kuni mavjudmiz.",
+        "call3": "Telefon: +8801611112222",
+        "write1": "Bizga yozing",
+        "write2": "Formumuzu doldurun va 24 soat ichida siz bilan bog'lanamiz.",
+        "write3":"E-postalar: customer@exclusive.com",
+        "write4": "E-postalar: support@exclusive.com"
+    },
+    "tg": {
+        "name": "Ismingiz *",
+        "email": "Emailingiz *",
+        "phone": "Telefoningiz *",
+        "message": "Xabaringiz *",
+        "button": "Xabar yuborish"
+    },
+    "about": {
+        "title": "Bizning hikoyamiz",
+        "description1": "2015-yilda ishga tushirilgan Exclusive — Janubiy Osiyodagi yetakchi onlayn savdo maydonchasi bo'lib, Bangladeshda faol faoliyat yuritadi. Keng ko'lamli marketing, ma'lumotlar va servis yechimlari bilan qo'llab-quvvatlanadigan Exclusive 10 500 sotuvchi va 300 ta brendga ega hamda butun mintaqa bo'ylab 3 million mijozga xizmat ko'rsatadi.",
+        "description2": "Exclusive 1 milliondan ortiq mahsulotlarni taklif etadi va juda tez sur'atlarda o'sib bormoqda. Exclusive assortimenti maishiy texnikadan tortib moda yo'nalishigacha bo'lgan turli toifalarni qamrab oladi."
+    },
+    "top_bar_sale_text": "Barcha cho'milish kiyimlari uchun yozgi savdo - 50% CHEGIRMA!",
+    "shopNow": "Sotib olish",
+    "aboutcard": {
+    "title1": "10.5k",
+    "description1": "Saytimizdagi faol sotuvchilar",
+    "title2": "33k",
+    "description2": "Oylik mahsulot savdosi",
+    "title3": "45.5k",
+    "description3": "Saytimizdagi faol mijozlar",
+    "title4": "25k",
+    "description4": "Saytimizdagi yillik yalpi savdo"
+},
+"section13": {
+    "title1": "BEPUL VA TEZKOR YETKAZIB BERISH",
+    "description1": "140$ dan yuqori barcha buyurtmalar uchun yetkazib berish bepul",
+    "title2": "24/7 MIJOZLARGA XIZMAT KO'RSATISH",
+    "description2": "24/7 rejimida do'stona mijozlarni qo'llab-quvvatlash",
+    "title3": "PULNI QAYTARISH KAFOLATI",
+    "description3": "Pullarni 30 kun ichida qaytarib beramiz"
+},
+  "account": {
+    "title": "Profilni tahrirlash",
+    "welcome": "Xush kelibsiz!",
+    "firstName": "Ism",
+    "lastName": "Familiya",
+    "email": "Elektron pochta",
+    "address": "Manzil",
+    "passChanges": "Parolni o'zgartirish",
+    "currentPass": "Joriy parol",
+    "newPass": "Yang parol",
+    "confPass": "Yang parolni tasdiqlang",
+    "cancel": "Bekor qilish",
+    "save": "O'zgarishlarni saqlash",
+    "manage": "Hisobni boshqarish",
+    "myProfile": "Mening profilim",
+    "orders": "Buyurtmalarim"
+  },
+  "Category": {
+    "category": "Kategoriyalar",
+    "browse": "Kategoriyalar bo'yicha ko'rish"
+  },
+  "Section4": {
+    "thisMonth": "Shu oy",
+    "bestSelling": "Eng ko'p sotilgan mahsulotlar",
+    "viewAll": "Hammasini ko'rish",
+    "addToCart": "Savatga qo'shish"
+  },
+  "Section5": {
+    "categories": "Kategoriyalar",
+    "title": "Musiqa tajribangizni oshiring",
+    "buyNow": "Sotib olish!",
+    "hours": "Soat",
+    "days": "Kun",
+    "minutes": "Daqiqa",
+    "seconds": "Soniya"
+  }
+}
+

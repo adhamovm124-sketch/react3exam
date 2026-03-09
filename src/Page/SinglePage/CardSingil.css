@@ -1,0 +1,127 @@
+.single-product-wrapper {
+    padding: 60px 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.path {
+    margin-bottom: 60px;
+    color: #808080;
+    font-size: 14px;
+}
+
+.main-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-side {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.small-box {
+    width: 170px;
+    height: 138px;
+    background: #F5F5F5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.small-box img { width: 110px; }
+
+.middle-side {
+    width: 500px;
+    height: 600px;
+    background: #F5F5F5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.middle-side img { width: 400px; }
+
+.right-side {
+    width: 400px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 16px 0;
+}
+
+.green-text {
+    color: #00FF66;
+    border-left: 1px solid gray;
+    padding-left: 10px;
+}
+
+.price-tag {
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.actions {
+    display: flex;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.counter {
+    display: flex;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+.counter button {
+    width: 40px;
+    height: 44px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.counter .red-btn { background: #DB4444; color: white; }
+
+.counter .num {
+    width: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+}
+
+.buy-btn {
+    background: #DB4444;
+    color: white;
+    border: none;
+    padding: 10px 48px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delivery-box {
+    margin-top: 40px;
+    border: 1px solid gray;
+    border-radius: 4px;
+}
+
+.delivery-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+}
+
+.top-border { border-top: 1px solid gray; }
