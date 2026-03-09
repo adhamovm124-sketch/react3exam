@@ -1,4 +1,3 @@
-import React from 'react'
 import './Footer.css'
 import { Send, Facebook, Twitter, Instagram, Linkedin } from 'lucide-react'
 import qr from '../../assets/qr.webp'
